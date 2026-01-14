@@ -21,9 +21,6 @@ public class Main {
             System.out.println("Area: " + triangle.getArea());
             System.out.println("Perimeter: " + triangle.getPerimeter());
 
-            // Пример с некорректными параметрами (будет исключение)
-            // Triangle invalidTriangle = new Triangle(1, 2, 10);
-
         } catch (RuntimeException e) {
             System.out.println("Error: " + e.getMessage());
         }
